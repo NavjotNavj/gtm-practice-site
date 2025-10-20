@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GTM Practice - Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Tag Manager -->
+    <script>
+      // Initialize dataLayer
+      window.dataLayer = window.dataLayer || [];
+
+      // TODO: Add your GTM container code here
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != "dataLayer" ? "&l=" + l : "";
+        j.async = true;
+        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, "script", "dataLayer", "GTM-554T8SC8");
+    </script>
+    <!-- End Google Tag Manager -->
+  </head>
+  <body class="bg-gray-50">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript
+      ><iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-554T8SC8"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe
+    ></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md mb-8">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="flex justify-between items-center py-4">
+          <div class="text-2xl font-bold text-blue-600">GTM Practice</div>
+          <div class="flex space-x-6">
+            <a
+              href="index.html"
+              class="px-4 py-2 rounded bg-blue-600 text-white"
+              >Home</a
+            >
+            <a
+              href="about.html"
+              class="px-4 py-2 rounded text-gray-700 hover:bg-gray-100"
+              >About</a
+            >
+            <a
+              href="products.html"
+              class="px-4 py-2 rounded text-gray-700 hover:bg-gray-100"
+              >Products</a
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Page Content -->
+    <div class="max-w-7xl mx-auto px-4 py-8">
+      <div class="max-w-4xl mx-auto">
+        <div
+          class="bg-gradient-to-r from-blue-500 to-purple-600 text-white p-12 rounded-lg shadow-xl mb-8"
+        >
+          <h1 class="text-5xl font-bold mb-4">Welcome to GTM Practice Store</h1>
+          <p class="text-xl mb-6">
+            Learn Google Tag Manager implementation with this demo site
+          </p>
+          <a
+            href="products.html"
+            id="shop-now-btn"
+            class="inline-block bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition"
+          >
+            Shop Now
+          </a>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-white p-6 rounded-lg shadow-md">
+            <div class="text-4xl mb-4">🎯</div>
+            <h3 class="text-xl font-bold mb-2">Track Everything</h3>
+            <p class="text-gray-600">
+              Practice implementing page views, clicks, and custom events
+            </p>
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow-md">
+            <div class="text-4xl mb-4">📊</div>
+            <h3 class="text-xl font-bold mb-2">Learn by Doing</h3>
+            <p class="text-gray-600">
+              Hands-on experience with real GTM implementation
+            </p>
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow-md">
+            <div class="text-4xl mb-4">✅</div>
+            <h3 class="text-xl font-bold mb-2">Test & Verify</h3>
+            <p class="text-gray-600">
+              Use GTM Preview mode to verify your tags
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white mt-16 py-8">
+      <div class="max-w-7xl mx-auto px-4 text-center">
+        <p>GTM Practice Site - For Learning Purposes Only</p>
+        <p class="text-sm text-gray-400 mt-2">
+          Check your browser console for dataLayer events
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      // Track button clicks
+      document
+        .getElementById("shop-now-btn")
+        .addEventListener("click", function (e) {
+          window.dataLayer.push({
+            event: "button_click",
+            button_name: "Shop Now",
+            button_location: "hero_section",
+          });
+        });
+
+      // Page view tracking
+      window.dataLayer.push({
+        event: "page_view",
+        page_title: "Home",
+        page_path: "/index.html",
+      });
+    </script>
+  </body>
+</html>

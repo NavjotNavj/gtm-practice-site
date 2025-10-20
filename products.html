@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GTM Practice - Products</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Tag Manager -->
+    <script>
+      // Initialize dataLayer
+      window.dataLayer = window.dataLayer || [];
+
+      // TODO: Add your GTM container code here
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != "dataLayer" ? "&l=" + l : "";
+        j.async = true;
+        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, "script", "dataLayer", "GTM-554T8SC8");
+    </script>
+    <!-- End Google Tag Manager -->
+  </head>
+  <body class="bg-gray-50">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript
+      ><iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-554T8SC8"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe
+    ></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md mb-8">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="flex justify-between items-center py-4">
+          <div class="text-2xl font-bold text-blue-600">GTM Practice</div>
+          <div class="flex space-x-6">
+            <a
+              href="index.html"
+              class="px-4 py-2 rounded text-gray-700 hover:bg-gray-100"
+              >Home</a
+            >
+            <a
+              href="about.html"
+              class="px-4 py-2 rounded text-gray-700 hover:bg-gray-100"
+              >About</a
+            >
+            <a
+              href="products.html"
+              class="px-4 py-2 rounded bg-blue-600 text-white"
+              >Products</a
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Page Content -->
+    <div class="max-w-7xl mx-auto px-4 py-8">
+      <div class="max-w-6xl mx-auto">
+        <h1 class="text-4xl font-bold mb-8 text-gray-800">Our Products</h1>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-2 gap-6">
+          <!-- Product 1 -->
+          <div
+            class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition product-card"
+          >
+            <div class="p-6">
+              <div class="text-6xl mb-4 text-center">📚</div>
+              <h3 class="text-2xl font-bold mb-2 text-gray-800">
+                Premium Analytics Course
+              </h3>
+              <p class="text-gray-600 mb-4">
+                Master Google Analytics 4 with our comprehensive course
+              </p>
+              <div class="flex items-center justify-between">
+                <span class="text-3xl font-bold text-blue-600">$99</span>
+                <button
+                  class="buy-now-btn bg-green-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-600 transition"
+                  data-product-id="1"
+                  data-product-name="Premium Analytics Course"
+                  data-product-price="99"
+                >
+                  Buy Now
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div
+            class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition product-card"
+          >
+            <div class="p-6">
+              <div class="text-6xl mb-4 text-center">🎓</div>
+              <h3 class="text-2xl font-bold mb-2 text-gray-800">
+                GTM Masterclass
+              </h3>
+              <p class="text-gray-600 mb-4">
+                Become a Google Tag Manager expert in 30 days
+              </p>
+              <div class="flex items-center justify-between">
+                <span class="text-3xl font-bold text-blue-600">$149</span>
+                <button
+                  class="buy-now-btn bg-green-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-600 transition"
+                  data-product-id="2"
+                  data-product-name="GTM Masterclass"
+                  data-product-price="149"
+                >
+                  Buy Now
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div
+            class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition product-card"
+          >
+            <div class="p-6">
+              <div class="text-6xl mb-4 text-center">💻</div>
+              <h3 class="text-2xl font-bold mb-2 text-gray-800">
+                Data Layer Workshop
+              </h3>
+              <p class="text-gray-600 mb-4">
+                Deep dive into data layer implementation
+              </p>
+              <div class="flex items-center justify-between">
+                <span class="text-3xl font-bold text-blue-600">$79</span>
+                <button
+                  class="buy-now-btn bg-green-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-600 transition"
+                  data-product-id="3"
+                  data-product-name="Data Layer Workshop"
+                  data-product-price="79"
+                >
+                  Buy Now
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div
+            class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition product-card"
+          >
+            <div class="p-6">
+              <div class="text-6xl mb-4 text-center">🎯</div>
+              <h3 class="text-2xl font-bold mb-2 text-gray-800">
+                Conversion Tracking Guide
+              </h3>
+              <p class="text-gray-600 mb-4">
+                Complete guide to tracking conversions effectively
+              </p>
+              <div class="flex items-center justify-between">
+                <span class="text-3xl font-bold text-blue-600">$59</span>
+                <button
+                  class="buy-now-btn bg-green-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-600 transition"
+                  data-product-id="4"
+                  data-product-name="Conversion Tracking Guide"
+                  data-product-price="59"
+                >
+                  Buy Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white mt-16 py-8">
+      <div class="max-w-7xl mx-auto px-4 text-center">
+        <p>GTM Practice Site - For Learning Purposes Only</p>
+        <p class="text-sm text-gray-400 mt-2">
+          Check your browser console for dataLayer events
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      // Page view tracking
+      window.dataLayer.push({
+        event: "page_view",
+        page_title: "Products",
+        page_path: "/products.html",
+      });
+
+      // Track all Buy Now button clicks
+      document.querySelectorAll(".buy-now-btn").forEach(function (button) {
+        button.addEventListener("click", function (e) {
+          var productId = this.getAttribute("data-product-id");
+          var productName = this.getAttribute("data-product-name");
+          var productPrice = this.getAttribute("data-product-price");
+
+          // Push purchase event to dataLayer
+          window.dataLayer.push({
+            event: "purchase_click",
+            product_id: productId,
+            product_name: productName,
+            product_price: productPrice,
+            currency: "USD",
+            button_location: "products_page",
+          });
+
+          // Optional: Enhanced Ecommerce tracking
+          window.dataLayer.push({
+            event: "add_to_cart",
+            ecommerce: {
+              items: [
+                {
+                  item_id: productId,
+                  item_name: productName,
+                  price: productPrice,
+                  quantity: 1,
+                },
+              ],
+            },
+          });
+
+          // Redirect to thank you page after short delay
+          setTimeout(function () {
+            window.location.href = "thankyou.html";
+          }, 300);
+        });
+      });
+
+      // Track product impressions
+      window.dataLayer.push({
+        event: "view_item_list",
+        ecommerce: {
+          items: [
+            {
+              item_id: "1",
+              item_name: "Premium Analytics Course",
+              price: 99,
+            },
+            {
+              item_id: "2",
+              item_name: "GTM Masterclass",
+              price: 149,
+            },
+            {
+              item_id: "3",
+              item_name: "Data Layer Workshop",
+              price: 79,
+            },
+            {
+              item_id: "4",
+              item_name: "Conversion Tracking Guide",
+              price: 59,
+            },
+          ],
+        },
+      });
+    </script>
+  </body>
+</html>
