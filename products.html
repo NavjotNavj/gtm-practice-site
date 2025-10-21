@@ -72,6 +72,10 @@
           <!-- Product 1 -->
           <div
             class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition product-card"
+            data-product-id="1"
+            data-product-name="Premium Analytics Course"
+            data-product-price="99"
+            data-product-category="Courses"
           >
             <div class="p-6">
               <div class="text-6xl mb-4 text-center">📚</div>
@@ -84,10 +88,21 @@
               <div class="flex items-center justify-between">
                 <span class="text-3xl font-bold text-blue-600">$99</span>
                 <button
+                  class="add-to-cart-btn bg-yellow-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-yellow-600 transition mr-2"
+                  data-product-id="1"
+                  data-product-name="Premium Analytics Course"
+                  data-product-price="99"
+                  data-product-category="Courses"
+                >
+                  Add to Cart
+                </button>
+                <button
                   class="buy-now-btn bg-green-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-600 transition"
                   data-product-id="1"
                   data-product-name="Premium Analytics Course"
                   data-product-price="99"
+                  data-product-category="Courses"
+                  style="display: none"
                 >
                   Buy Now
                 </button>
@@ -98,6 +113,10 @@
           <!-- Product 2 -->
           <div
             class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition product-card"
+            data-product-id="2"
+            data-product-name="GTM Masterclass"
+            data-product-price="149"
+            data-product-category="Courses"
           >
             <div class="p-6">
               <div class="text-6xl mb-4 text-center">🎓</div>
@@ -110,10 +129,21 @@
               <div class="flex items-center justify-between">
                 <span class="text-3xl font-bold text-blue-600">$149</span>
                 <button
+                  class="add-to-cart-btn bg-yellow-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-yellow-600 transition mr-2"
+                  data-product-id="2"
+                  data-product-name="GTM Masterclass"
+                  data-product-price="149"
+                  data-product-category="Courses"
+                >
+                  Add to Cart
+                </button>
+                <button
                   class="buy-now-btn bg-green-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-600 transition"
                   data-product-id="2"
                   data-product-name="GTM Masterclass"
                   data-product-price="149"
+                  data-product-category="Courses"
+                  style="display: none"
                 >
                   Buy Now
                 </button>
@@ -124,6 +154,10 @@
           <!-- Product 3 -->
           <div
             class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition product-card"
+            data-product-id="3"
+            data-product-name="Data Layer Workshop"
+            data-product-price="79"
+            data-product-category="Workshops"
           >
             <div class="p-6">
               <div class="text-6xl mb-4 text-center">💻</div>
@@ -136,10 +170,21 @@
               <div class="flex items-center justify-between">
                 <span class="text-3xl font-bold text-blue-600">$79</span>
                 <button
+                  class="add-to-cart-btn bg-yellow-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-yellow-600 transition mr-2"
+                  data-product-id="3"
+                  data-product-name="Data Layer Workshop"
+                  data-product-price="79"
+                  data-product-category="Workshops"
+                >
+                  Add to Cart
+                </button>
+                <button
                   class="buy-now-btn bg-green-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-600 transition"
                   data-product-id="3"
                   data-product-name="Data Layer Workshop"
                   data-product-price="79"
+                  data-product-category="Workshops"
+                  style="display: none"
                 >
                   Buy Now
                 </button>
@@ -150,6 +195,10 @@
           <!-- Product 4 -->
           <div
             class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition product-card"
+            data-product-id="4"
+            data-product-name="Conversion Tracking Guide"
+            data-product-price="59"
+            data-product-category="Guides"
           >
             <div class="p-6">
               <div class="text-6xl mb-4 text-center">🎯</div>
@@ -162,16 +211,46 @@
               <div class="flex items-center justify-between">
                 <span class="text-3xl font-bold text-blue-600">$59</span>
                 <button
+                  class="add-to-cart-btn bg-yellow-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-yellow-600 transition mr-2"
+                  data-product-id="4"
+                  data-product-name="Conversion Tracking Guide"
+                  data-product-price="59"
+                  data-product-category="Guides"
+                >
+                  Add to Cart
+                </button>
+                <button
                   class="buy-now-btn bg-green-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-600 transition"
                   data-product-id="4"
                   data-product-name="Conversion Tracking Guide"
                   data-product-price="59"
+                  data-product-category="Guides"
+                  style="display: none"
                 >
                   Buy Now
                 </button>
               </div>
             </div>
           </div>
+        </div>
+
+        <!-- Shopping Cart Summary (appears after adding items) -->
+        <div
+          id="cart-summary"
+          class="fixed bottom-4 right-4 bg-white p-4 rounded-lg shadow-2xl"
+          style="display: none"
+        >
+          <h3 class="font-bold text-lg mb-2">Cart Summary</h3>
+          <div id="cart-items" class="text-sm mb-3"></div>
+          <div class="text-xl font-bold mb-3">
+            Total: $<span id="cart-total">0</span>
+          </div>
+          <button
+            id="checkout-btn"
+            class="w-full bg-green-500 text-white px-4 py-2 rounded-lg font-semibold hover:bg-green-600 transition"
+          >
+            Proceed to Checkout
+          </button>
         </div>
       </div>
     </div>
@@ -187,6 +266,9 @@
     </footer>
 
     <script>
+      // Initialize cart
+      let cart = [];
+
       // Page view tracking
       window.dataLayer.push({
         event: "page_view",
@@ -194,46 +276,169 @@
         page_path: "/products.html",
       });
 
-      // Track all Buy Now button clicks
+      // AMPLITUDE FUNNEL STEP 1: Product View
+      // Track when products are viewed on page load
+      document.querySelectorAll(".product-card").forEach(function (card) {
+        var productId = card.getAttribute("data-product-id");
+        var productName = card.getAttribute("data-product-name");
+        var productPrice = card.getAttribute("data-product-price");
+        var productCategory = card.getAttribute("data-product-category");
+
+        // Push product_view event for Amplitude
+        window.dataLayer.push({
+          event: "product_view",
+          product_id: productId,
+          product_name: productName,
+          product_price: parseFloat(productPrice),
+          product_category: productCategory,
+          currency: "USD",
+        });
+      });
+
+      console.log("📊 AMPLITUDE EVENT: product_view fired for all products");
+
+      // AMPLITUDE FUNNEL STEP 2: Add to Cart
+      document.querySelectorAll(".add-to-cart-btn").forEach(function (button) {
+        button.addEventListener("click", function (e) {
+          var productId = this.getAttribute("data-product-id");
+          var productName = this.getAttribute("data-product-name");
+          var productPrice = parseFloat(
+            this.getAttribute("data-product-price")
+          );
+          var productCategory = this.getAttribute("data-product-category");
+
+          // Add to cart array
+          cart.push({
+            id: productId,
+            name: productName,
+            price: productPrice,
+            category: productCategory,
+          });
+
+          // Push add_to_cart event for Amplitude
+          window.dataLayer.push({
+            event: "add_to_cart",
+            product_id: productId,
+            product_name: productName,
+            product_price: productPrice,
+            product_category: productCategory,
+            currency: "USD",
+            cart_size: cart.length,
+          });
+
+          console.log("🛒 AMPLITUDE EVENT: add_to_cart fired", {
+            product: productName,
+            cart_size: cart.length,
+          });
+
+          // Show Buy Now button and hide Add to Cart
+          this.style.display = "none";
+          this.parentElement.querySelector(".buy-now-btn").style.display =
+            "inline-block";
+
+          // Update cart summary
+          updateCartSummary();
+
+          // Visual feedback
+          this.parentElement.parentElement.parentElement.classList.add(
+            "ring-4",
+            "ring-yellow-400"
+          );
+        });
+      });
+
+      // Update cart summary display
+      function updateCartSummary() {
+        const cartSummary = document.getElementById("cart-summary");
+        const cartItems = document.getElementById("cart-items");
+        const cartTotal = document.getElementById("cart-total");
+
+        if (cart.length > 0) {
+          cartSummary.style.display = "block";
+
+          // Display items
+          cartItems.innerHTML = cart
+            .map((item) => `<div>${item.name} - $${item.price}</div>`)
+            .join("");
+
+          // Calculate total
+          const total = cart.reduce((sum, item) => sum + item.price, 0);
+          cartTotal.textContent = total.toFixed(2);
+        }
+      }
+
+      // Checkout button - leads to purchase
+      document
+        .getElementById("checkout-btn")
+        .addEventListener("click", function () {
+          // Push begin_checkout event
+          window.dataLayer.push({
+            event: "begin_checkout",
+            cart_size: cart.length,
+            cart_value: cart.reduce((sum, item) => sum + item.price, 0),
+            currency: "USD",
+          });
+
+          console.log("💳 AMPLITUDE EVENT: begin_checkout fired");
+
+          // Redirect to thank you page (which will fire purchase_complete)
+          window.location.href = "thankyou.html";
+        });
+
+      // Individual Buy Now buttons (direct purchase without cart)
       document.querySelectorAll(".buy-now-btn").forEach(function (button) {
         button.addEventListener("click", function (e) {
           var productId = this.getAttribute("data-product-id");
           var productName = this.getAttribute("data-product-name");
-          var productPrice = this.getAttribute("data-product-price");
+          var productPrice = parseFloat(
+            this.getAttribute("data-product-price")
+          );
+          var productCategory = this.getAttribute("data-product-category");
 
-          // Push purchase event to dataLayer
+          // If not already in cart, add it first
+          const inCart = cart.find((item) => item.id === productId);
+          if (!inCart) {
+            cart.push({
+              id: productId,
+              name: productName,
+              price: productPrice,
+              category: productCategory,
+            });
+
+            window.dataLayer.push({
+              event: "add_to_cart",
+              product_id: productId,
+              product_name: productName,
+              product_price: productPrice,
+              product_category: productCategory,
+              currency: "USD",
+              cart_size: cart.length,
+            });
+          }
+
+          // Push begin_checkout event
           window.dataLayer.push({
-            event: "purchase_click",
-            product_id: productId,
-            product_name: productName,
-            product_price: productPrice,
+            event: "begin_checkout",
+            cart_size: cart.length,
+            cart_value: cart.reduce((sum, item) => sum + item.price, 0),
             currency: "USD",
-            button_location: "products_page",
           });
 
-          // Optional: Enhanced Ecommerce tracking
-          window.dataLayer.push({
-            event: "add_to_cart",
-            ecommerce: {
-              items: [
-                {
-                  item_id: productId,
-                  item_name: productName,
-                  price: productPrice,
-                  quantity: 1,
-                },
-              ],
-            },
-          });
+          console.log(
+            "💳 AMPLITUDE EVENT: begin_checkout fired (direct purchase)"
+          );
 
-          // Redirect to thank you page after short delay
+          // Store cart in sessionStorage for thank you page
+          sessionStorage.setItem("purchaseCart", JSON.stringify(cart));
+
+          // Redirect to thank you page
           setTimeout(function () {
             window.location.href = "thankyou.html";
           }, 300);
         });
       });
 
-      // Track product impressions
+      // Enhanced Ecommerce - view_item_list
       window.dataLayer.push({
         event: "view_item_list",
         ecommerce: {
@@ -242,21 +447,25 @@
               item_id: "1",
               item_name: "Premium Analytics Course",
               price: 99,
+              item_category: "Courses",
             },
             {
               item_id: "2",
               item_name: "GTM Masterclass",
               price: 149,
+              item_category: "Courses",
             },
             {
               item_id: "3",
               item_name: "Data Layer Workshop",
               price: 79,
+              item_category: "Workshops",
             },
             {
               item_id: "4",
               item_name: "Conversion Tracking Guide",
               price: 59,
+              item_category: "Guides",
             },
           ],
         },
